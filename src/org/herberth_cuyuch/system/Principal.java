@@ -3,6 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package org.herberth_cuyuch.system;
+import java.util.HashSet;
 import org.herberth_cuyuch.model.*;
 
 /**
@@ -14,6 +15,7 @@ public class Principal {
         System.out.println("Hola mundo!, este es mi primer objeto(Aun no esta)");
         //Asociar perro a principal 
         Perro tommy = new Perro();
+        Perro perro2 = new Perro();
         
         System.out.println("Nombre "  + tommy.getNombre() + ".");
         
@@ -30,6 +32,12 @@ public class Principal {
         //tommy.nombre = "Angel";         
 
         tommy.ladrar();
+        
+        perro2.setNombre("Chuleta");
+        perro2.setColor("Negro");
+        
+        
+        
         
         System.out.println("Esta vivo.");
         
